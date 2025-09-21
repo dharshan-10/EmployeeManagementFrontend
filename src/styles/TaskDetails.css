@@ -1,0 +1,51 @@
+.task-details-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.task-details-container h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #111;
+}
+
+.task-details-container p {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  color: #333;
+}
+
+.task-details-container strong {
+  color: #000;
+}
+
+.task-status.completed {
+  color: green;
+  font-weight: bold;
+}
+
+.task-status.pending {
+  color: #ef4444;
+  font-weight: bold;
+}
+
+.task-details-container button {
+  margin-top: 1.5rem;
+  padding: 0.5rem 1rem;
+  background-color: #00d4ff;
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.task-details-container button:hover {
+  background-color: #00b8e6;
+}

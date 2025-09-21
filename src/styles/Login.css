@@ -1,0 +1,145 @@
+/* Body and background */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  height: 100%;
+  background: linear-gradient(135deg, #343541, #4b4268, #1f1f2e);
+  background-size: 400% 400%;
+  animation: gradientAnimation 15s ease infinite;
+  color: #d1d5db;
+}
+
+/* Gradient animation */
+@keyframes gradientAnimation {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.login-container {
+  height: 100vh;                       /* Full screen height */
+  width: 100%;                         /* Full width */
+  display: flex;
+  align-items: center;                 /* Vertical center */
+  justify-content: center;             /* Horizontal center */
+  background: linear-gradient(135deg, #2c3e50, #4ca1af); 
+  box-sizing: border-box;
+  padding: 20px;
+}
+
+.login-card {
+  background-color: #202123;
+  padding: 2.5rem;
+  border-radius: 14px;
+  width: 100%;
+  max-width: 420px;                     /* Card size */
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+  text-align: center;
+}
+
+/* Title & subtitle */
+.login-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.login-subtitle {
+  font-size: 15px;
+  color: #9ca3af;
+  margin-bottom: 25px;
+}
+
+/* Form fields */
+.login-form .field {
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.login-form label {
+  display: block;
+  font-size: 14px;
+  color: #9ca3af;
+  margin-bottom: 6px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #444;
+  background-color: #2a2b2f;
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.login-form input:focus {
+  border-color: #10a37f;
+  box-shadow: 0 0 0 3px rgba(16, 163, 127, 0.2);
+}
+
+/* Password toggle */
+.password-wrapper {
+  position: relative;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  color: #9ca3af;
+  cursor: pointer;
+}
+
+/* Submit button */
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #10a37f;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s;
+  color: #fff;
+}
+
+.submit-btn:hover {
+  background-color: #0e8a6b;
+}
+
+/* Alerts */
+.alert {
+  background-color: #f87171;
+  color: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+/* Signup link */
+.signup {
+  margin-top: 18px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.signup a {
+  color: #10a37f;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signup a:hover {
+  text-decoration: underline;
+}

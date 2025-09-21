@@ -1,0 +1,204 @@
+.employee-tasks-container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 25px;
+  background-color: #f9fafb;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Header */
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+.header-row h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Generic Button */
+.btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Specific Buttons */
+.btn-back {
+  background-color: #6b7280;
+  color: white;
+}
+.btn-back:hover {
+  background-color: #4b5563;
+}
+.btn-add {
+  background-color: #4f46e5;
+  color: white;
+}
+.btn-add:hover {
+  background-color: #4338ca;
+}
+.btn-green {
+  background-color: #10b981;
+  color: white;
+}
+.btn-green:hover {
+  background-color: #059669;
+}
+.btn-red {
+  background-color: #ef4444;
+  color: white;
+}
+.btn-red:hover {
+  background-color: #b91c1c;
+}
+
+/* Add Task Form */
+.add-task-form {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 25px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+.add-task-form input,
+.add-task-form textarea {
+  margin-bottom: 15px;
+  padding: 12px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+.add-task-form input:focus,
+.add-task-form textarea:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79,70,229,0.2);
+  outline: none;
+}
+.add-task-form textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+.form-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Table Styling */
+.table-wrapper {
+  background: white;
+  border-radius: 10px;
+  overflow-x: auto;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+.employee-tasks-container table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+}
+.employee-tasks-container th,
+.employee-tasks-container td {
+  padding: 14px 16px;
+  font-size: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+.employee-tasks-container th {
+  background-color: #1f2937;
+  color: white;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+}
+.employee-tasks-container tr:hover td {
+  background-color: #f3f4f6;
+  transition: background 0.2s ease;
+}
+
+/* Status labels */
+.status-completed {
+  color: #16a34a;
+  font-weight: 600;
+}
+.status-pending {
+  color: #f59e0b;
+  font-weight: 600;
+}
+.status-rejected {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  .header-row {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .form-buttons {
+    flex-direction: column;
+  }
+  .employee-tasks-container table {
+    font-size: 13px;
+  }
+  .employee-tasks-container th,
+  .employee-tasks-container td {
+    padding: 10px 12px;
+  }
+}
+
+/* Modal overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Modal content */
+.modal-content {
+  background: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  width: 80%;
+  max-width: 900px;
+  position: relative;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Close button */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+}
